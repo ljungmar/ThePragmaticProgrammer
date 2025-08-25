@@ -4,9 +4,9 @@ var app = builder.Build();
 
 var people = new List<Person>
 {
-    new Person(1, "Anna"),
-    new Person(2, "Marcus"),
-    new Person(3, "Freja")
+    new Person(1, "Bob"),
+    new Person(2, "Charles"),
+    new Person(3, "Agnes")
 };
 
 var person = (5, "Q");
